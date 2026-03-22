@@ -1,0 +1,18 @@
+# 使用方式（在 backend/wuwa-site 目录下）：
+#   copy application-local.yml.example application-local.yml   (Windows CMD)
+#   Copy-Item application-local.yml.example application-local.yml   (PowerShell)
+# 然后填写真实值。application-local.yml 已在仓库 .gitignore 中，不会推到 GitHub。
+
+spring:
+  datasource:
+    password: "你的MySQL密码"
+
+wuwa:
+  admin:
+    # 首次启动会按此账号写入数据库（若库中尚无管理员）
+    password: "你的管理端登录密码"
+  jwt:
+    # 生产环境务必改为足够长的随机串
+    secret: "至少32字符的随机字符串请自行生成"
+  wiki:
+    devcode: "从浏览器开发者工具 Wiki 请求头复制的 devcode"

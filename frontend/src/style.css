@@ -1,0 +1,86 @@
+/* 鸣潮风格：深青 + 琥珀点缀 */
+:root {
+  --wuwa-bg-deep: #0a1218;
+  --wuwa-bg-mid: #0f1c26;
+  --wuwa-surface: rgba(18, 32, 44, 0.72);
+  --wuwa-border: rgba(120, 200, 220, 0.18);
+  --wuwa-glow: rgba(64, 196, 220, 0.35);
+  --wuwa-text: #e8f4f8;
+  --wuwa-text-muted: #8aa8b8;
+  --wuwa-accent: #5ee1ff;
+  --wuwa-accent-dim: #3a9fb8;
+  --wuwa-amber: #e8c078;
+  --wuwa-radius: 14px;
+  --wuwa-font: "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--wuwa-font);
+  color: var(--wuwa-text);
+  background: var(--wuwa-bg-deep);
+  min-height: 100vh;
+  background-image:
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(64, 180, 200, 0.22), transparent 55%),
+    radial-gradient(ellipse 60% 50% at 100% 50%, rgba(30, 80, 100, 0.35), transparent),
+    radial-gradient(ellipse 50% 40% at 0% 80%, rgba(232, 192, 120, 0.06), transparent),
+    linear-gradient(180deg, var(--wuwa-bg-deep) 0%, var(--wuwa-bg-mid) 45%, #0a1016 100%);
+  background-attachment: fixed;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Element Plus 在深色背景下的卡片/输入微调 */
+.el-card {
+  --el-card-bg-color: var(--wuwa-surface) !important;
+  --el-card-border-color: var(--wuwa-border) !important;
+  color: var(--wuwa-text) !important;
+  backdrop-filter: blur(12px);
+  border-radius: var(--wuwa-radius) !important;
+}
+
+.el-card__header {
+  border-bottom-color: var(--wuwa-border) !important;
+}
+
+.el-input__wrapper {
+  background: rgba(10, 20, 28, 0.6) !important;
+  box-shadow: 0 0 0 1px var(--wuwa-border) inset !important;
+}
+
+.el-input__inner {
+  color: var(--wuwa-text) !important;
+}
+
+.el-pagination.is-background .el-pager li,
+.el-pagination.is-background .btn-prev,
+.el-pagination.is-background .btn-next {
+  background: rgba(20, 36, 48, 0.8) !important;
+  color: var(--wuwa-text-muted) !important;
+}
+
+.el-pagination.is-background .el-pager li.is-active {
+  background: linear-gradient(135deg, var(--wuwa-accent-dim), var(--wuwa-accent)) !important;
+  color: #041018 !important;
+}
+
+.el-descriptions__body {
+  background: transparent !important;
+}
+
+.el-descriptions__label {
+  color: var(--wuwa-text-muted) !important;
+}
+
+.el-descriptions__content {
+  color: var(--wuwa-text) !important;
+}
